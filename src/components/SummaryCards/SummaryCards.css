@@ -1,0 +1,75 @@
+/* .summary-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 4px 24px 20px;
+}
+
+@media (max-width: 640px) {
+  .summary-cards {
+    padding: 4px 16px 16px;
+    gap: 8px;
+  }
+} */
+
+
+ /* .summary-card { */
+  /* flex: 1;          Makes each card expand */
+  /* min-width: 180px; Minimum width of each card */
+  /* display: flex; */
+  /* align-items: center; */
+  /* gap: 10px;
+  background: #ffffff;
+  border: 1px solid #e4e8ec;
+  border-radius: 6px; */
+  /* padding: 16px 20px; } */
+
+/* 
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  padding: 4px 24px 20px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #e4e8ec;
+  border-radius: 6px;
+  padding: 16px 20px;
+}
+
+@media (max-width: 1024px) {
+  .summary-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 4px 16px 16px;
+  }
+} */
+
+.summary-cards {
+  display: flex;
+  flex-wrap: nowrap;   /* Prevents cards from moving to the next line */
+  gap: 10px;
+  padding: 4px 24px 20px;
+}
+
+.summary-card {
+  flex: 1;             /* Every card gets equal width */
+  min-width: 0;        /* Allows cards to shrink if needed */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #e4e8ec;
+  border-radius: 6px;
+  padding: 16px 20px;
+}

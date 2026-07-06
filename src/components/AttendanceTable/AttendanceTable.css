@@ -1,0 +1,87 @@
+.attendance-table__wrapper {
+  margin: 0 24px 24px;
+  background: #ffffff;
+  border: 1px solid #e4e8ec;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: 560px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.attendance-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #f5f7fa;
+  color: #5a6472;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 2px solid #e4e8ec;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: background 0.12s ease;
+}
+
+.attendance-table thead th:hover {
+  background: #eaf2f8;
+  color: #1892d6;
+}
+
+.attendance-table__th-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.attendance-table__sort-icon {
+  font-size: 10px;
+  color: #c2cad2;
+}
+
+.attendance-table__sort-icon--active {
+  color: #1892d6;
+}
+
+.attendance-table__empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #9aa5b1;
+  font-size: 13px;
+}
+
+/* Custom scrollbar for a polished look */
+.attendance-table__wrapper::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.attendance-table__wrapper::-webkit-scrollbar-track {
+  background: #f5f7fa;
+}
+
+.attendance-table__wrapper::-webkit-scrollbar-thumb {
+  background: #c2cad2;
+  border-radius: 4px;
+}
+
+.attendance-table__wrapper::-webkit-scrollbar-thumb:hover {
+  background: #9aa5b1;
+}
+
+@media (max-width: 640px) {
+  .attendance-table__wrapper {
+    margin: 0 16px 16px;
+    max-height: 480px;
+  }
+}

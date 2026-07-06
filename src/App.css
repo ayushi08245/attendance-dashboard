@@ -1,0 +1,18 @@
+/* Global design tokens and base typography for the app. */
+
+:root {
+  --color-primary: #1892d6;
+  --color-primary-dark: #157cb8;
+  --color-bg: #f0f3f6;
+  --color-surface: #ffffff;
+  --color-border: #e4e8ec;
+  --color-text: #2b3542;
+  --color-text-muted: #7a8593;
+  --font-family-base: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background: var(--color-bg);
+  color: var(--color-text);
+}

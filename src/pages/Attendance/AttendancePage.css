@@ -1,0 +1,32 @@
+.attendance-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.attendance-page__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-right: 24px;
+}
+
+.attendance-page__table-search {
+  width: 240px;
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .attendance-page__toolbar {
+    padding-right: 16px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .attendance-page__table-search {
+    width: 100%;
+    padding: 0 16px;
+  }
+}

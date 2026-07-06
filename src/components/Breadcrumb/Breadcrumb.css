@@ -1,0 +1,34 @@
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 400;
+  color: #3d4a58;
+  flex-wrap: wrap;
+}
+
+.breadcrumb__segment {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb__link {
+  color: #8b95a1;
+}
+
+.breadcrumb__current {
+  color: #2b3542;
+  font-weight: 500;
+}
+
+.breadcrumb__separator {
+  margin: 0 8px;
+  color: #c2cad2;
+  font-size: 18px;
+}
+
+@media (max-width: 640px) {
+  .breadcrumb {
+    font-size: 18px;
+  }
+}

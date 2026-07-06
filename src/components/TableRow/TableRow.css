@@ -1,0 +1,43 @@
+.table-row {
+  transition: background 0.12s ease;
+}
+
+.table-row:hover {
+  background: #f4faff;
+}
+
+.table-row td {
+  padding: 11px 14px;
+  font-size: 13px;
+  color: #3d4a58;
+  white-space: nowrap;
+  border-bottom: 1px solid #edf1f4;
+}
+
+.table-row__date {
+  color: #1892d6;
+  font-weight: 500;
+}
+
+.table-row__hours {
+  font-weight: 600;
+  color: #2b3542;
+}
+
+.table-row__dash {
+  color: #c2cad2;
+}
+
+.table-row__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.table-row__badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
